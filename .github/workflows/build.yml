@@ -133,7 +133,7 @@ jobs:
         run: ./.ci/linux.sh
 
   macos:
-    runs-on: 'macos-26'
+    runs-on: 'macos-15'
     env:
       CCACHE_DIR: ${{ github.workspace }}/.ccache
       CCACHE_COMPILERCHECK: content
